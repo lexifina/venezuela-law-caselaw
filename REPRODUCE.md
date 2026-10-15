@@ -1,0 +1,1 @@
+Built by Lexifina's vecaselaw scripts: cdx_dump.py lists the Internet Archive's captures of historico.tsj.gob.ve/decisiones/; index.py keeps one capture per decision page and reads the decision date from the file name; fetch.py reads each capture's raw page (id_) and keeps its text; build.py writes one file and one commit per decision in date order and leaves out protected cases.
